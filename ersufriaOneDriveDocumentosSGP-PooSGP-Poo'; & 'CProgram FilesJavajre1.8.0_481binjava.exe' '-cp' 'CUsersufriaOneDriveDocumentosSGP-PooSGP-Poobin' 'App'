@@ -1,0 +1,23 @@
+[33mcommit fb22bf65d16f261e508409ccb4cfa0f74e8fd173[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Oto Frias <otogf@hotmail.com>
+Date:   Sat May 9 10:07:24 2026 -0300
+
+    Entidade Tarefa
+
+[33mcommit 271bcd1f4059f0b5b99607e220bc5a22ff877683[m
+Author: Oto Frias <otogf@hotmail.com>
+Date:   Sat May 9 09:52:22 2026 -0300
+
+    Entidade Projeto
+
+[33mcommit b8ac953d9764565f15dcff57afda48e935862d07[m
+Author: Oto Frias <otogf@hotmail.com>
+Date:   Sat May 9 09:36:09 2026 -0300
+
+    Entendidade Usuario
+
+[33mcommit 0a1514819d34e31aa1ad009aa454652f148208d4[m
+Author: Oto frias <otogf@hotmail.com>
+Date:   Sat May 9 09:16:38 2026 -0300
+
+    Criação do modelo
