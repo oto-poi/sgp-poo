@@ -56,6 +56,3 @@ git clone [https://github.com/seu-usuario/sgp-poo.git](https://github.com/seu-us
 3. **Compile os arquivos `.java`.** Se estiver usando o VS Code com o *Extension Pack for Java*, os arquivos na pasta `src` serão compilados automaticamente para a pasta `bin/`.
 4. **Execute o arquivo `App.java`.** Ele contém um script básico no método `main` que instancia e relaciona as classes do sistema para fins de demonstração.
 
-## ✍️ Autor
-
-**Alexandre de Souza Junior** - Professor e Desenvolvedor.
